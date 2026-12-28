@@ -16337,6 +16337,862 @@
     "arxiv:2612.31361": {
       "first_seen_report_date": "2026-12-21",
       "title": "CaRP: Confidence and Reliability in Parsing"
+    },
+    "arxiv:2612.35130": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?"
+    },
+    "arxiv:2612.35525": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models"
+    },
+    "arxiv:2612.37194": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent"
+    },
+    "arxiv:2612.37218": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism"
+    },
+    "arxiv:2612.37228": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis"
+    },
+    "arxiv:2612.37245": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest"
+    },
+    "arxiv:2612.37271": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems"
+    },
+    "arxiv:2612.37295": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models"
+    },
+    "arxiv:2612.37361": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations"
+    },
+    "arxiv:2612.37372": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "PANSci: Physics-Aware Neuro-Symbolic Program Synthesis for Computational Science"
+    },
+    "arxiv:2612.37458": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization"
+    },
+    "arxiv:2612.37479": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Nonmonotone Scaling of Best-of-N under Reward Misalignment"
+    },
+    "arxiv:2612.37485": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams"
+    },
+    "arxiv:2612.37493": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment"
+    },
+    "arxiv:2612.37520": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis"
+    },
+    "arxiv:2612.37566": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible"
+    },
+    "arxiv:2612.37570": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning"
+    },
+    "arxiv:2612.37602": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation"
+    },
+    "arxiv:2612.37610": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent"
+    },
+    "arxiv:2612.37611": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?"
+    },
+    "arxiv:2612.37618": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs"
+    },
+    "arxiv:2612.37651": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents"
+    },
+    "arxiv:2612.37656": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games"
+    },
+    "arxiv:2612.37674": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information"
+    },
+    "arxiv:2612.37731": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation"
+    },
+    "arxiv:2612.37735": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies"
+    },
+    "arxiv:2612.37771": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Decision Assistants"
+    },
+    "arxiv:2612.37838": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"
+    },
+    "arxiv:2612.37840": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs"
+    },
+    "arxiv:2612.37883": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset"
+    },
+    "arxiv:2612.37895": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification"
+    },
+    "arxiv:2612.37932": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Adaptive Test Selection and Refinement for Reinforcement Learning in Program Repair and Unit Test Generation"
+    },
+    "arxiv:2612.37939": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "One Session or Many? Comparing How LLM Agents Search Code for Specification Violations"
+    },
+    "arxiv:2612.37946": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems"
+    },
+    "arxiv:2612.37961": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Generative sea ice forecasting with data-driven weather ensembles"
+    },
+    "arxiv:2612.37993": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "StrandXAI: Motif Localization, Spacing Generalization, and Strand Robustness in Genomics"
+    },
+    "arxiv:2612.37994": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning"
+    },
+    "arxiv:2612.38007": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production"
+    },
+    "arxiv:2612.38017": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Small Language Models as Autonomous Operational Agents"
+    },
+    "arxiv:2612.38043": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games"
+    },
+    "arxiv:2612.38049": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis"
+    },
+    "arxiv:2612.38051": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics"
+    },
+    "arxiv:2612.38052": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics"
+    },
+    "arxiv:2612.38056": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Understanding API Breaking Changes in Quantum Software: From Empirical Analysis to Agentic Migration"
+    },
+    "arxiv:2612.38064": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis"
+    },
+    "arxiv:2612.38115": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills"
+    },
+    "arxiv:2612.38116": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Cross-provider Refusal of AI Agents: Lessons from Revocation in the Web PKI"
+    },
+    "arxiv:2612.38122": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning"
+    },
+    "arxiv:2612.38128": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs"
+    },
+    "arxiv:2612.38138": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits"
+    },
+    "arxiv:2612.38157": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Learning Agentic Vision-Language Game Agents from Trajectory-Derived Supervision"
+    },
+    "arxiv:2612.38215": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference"
+    },
+    "arxiv:2612.38225": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Capabilities of Gemini 4 in Medicine"
+    },
+    "arxiv:2612.38261": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Mismatch Reveals Reliability: Robust Multi-View Learning against Test-Time View Noise"
+    },
+    "arxiv:2612.38314": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Pruning Control for AI Swarms"
+    },
+    "arxiv:2612.38322": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "CRRBench: Benchmarking LLMs on Rule-Conditioned Contract Risk Review"
+    },
+    "arxiv:2612.38327": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Silent gaming in clinical AI agents"
+    },
+    "arxiv:2612.38412": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium?"
+    },
+    "arxiv:2612.38414": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Predicting a Tennis Player's Skill Level Without Seeing the Player"
+    },
+    "arxiv:2612.38436": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Agentic Performance Analysis of Heterogeneous and Large-Scale Parallel Applications"
+    },
+    "arxiv:2612.38454": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Support-Safe Functional Spectra for Gauge-Invariant Language Model Interventions"
+    },
+    "arxiv:2612.38463": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries"
+    },
+    "arxiv:2612.38480": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents"
+    },
+    "arxiv:2612.38495": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Continual Learning Without Forgetting? An Empirical Study of Optimizer Choice"
+    },
+    "arxiv:2612.38501": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Adaptive Calibration for Reliable Recommendations"
+    },
+    "arxiv:2612.38524": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair"
+    },
+    "arxiv:2612.38526": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "BayesReAct: A Sequential Decision-Making Framework for LLM Agents"
+    },
+    "arxiv:2612.38552": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search"
+    },
+    "arxiv:2612.38570": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?"
+    },
+    "arxiv:2612.38589": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents"
+    },
+    "arxiv:2612.38590": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Judge Before You Reuse: Experience Management with Decision Models for LLM Agents"
+    },
+    "arxiv:2612.38594": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Agentic Interdependency Discovery with Bayesian Feedback for Railway Drainage Management"
+    },
+    "arxiv:2612.38617": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts"
+    },
+    "arxiv:2612.38626": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Explanation Drift Under Adversarial Perturbation: Evaluating the Stability of Local Explainability in Ensemble Text Classifiers for Extremist Content Detection"
+    },
+    "arxiv:2612.38654": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Replications and specification range analyses with selectively blinded AI agents"
+    },
+    "arxiv:2612.38661": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "What Makes a Good Harness for Robot-Use Agents?"
+    },
+    "arxiv:2612.38706": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment"
+    },
+    "arxiv:2612.38722": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Robust Operator Learning under Realistic Noise"
+    },
+    "arxiv:2612.38733": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Sound and Complete Proof Certification of Constraint Programming Solvers"
+    },
+    "arxiv:2612.38754": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning"
+    },
+    "arxiv:2612.38761": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "AnaGlyph: Contrastive Representation Learning for a Topology-Aware LLM on Analog Circuit Netlists"
+    },
+    "arxiv:2612.38765": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done"
+    },
+    "arxiv:2612.38770": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Can Agentic-based Code Generation Convergence serve as a Correctness Signal?"
+    },
+    "arxiv:2612.38777": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software"
+    },
+    "arxiv:2612.38783": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Select Before You Act: Pre-Commitment Guidance for Agentic On-Policy Distillation"
+    },
+    "arxiv:2612.38786": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances"
+    },
+    "arxiv:2612.38798": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Interrogate, Then Read: Selective Observation Access for LLM Agents"
+    },
+    "arxiv:2612.38804": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents"
+    },
+    "arxiv:2612.38862": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series"
+    },
+    "arxiv:2612.38890": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Physics-Informed Wiener Chaos Operators for It\u00f4 Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity"
+    },
+    "arxiv:2612.38990": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs"
+    },
+    "arxiv:2612.39015": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design"
+    },
+    "arxiv:2612.39040": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Proceedings 14th and 15th International Workshop on Theorem proving components for Educational software"
+    },
+    "arxiv:2612.39045": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints"
+    },
+    "arxiv:2612.39056": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Shutdownable Agents through Length-Neutral Policy Optimization"
+    },
+    "arxiv:2612.39062": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing"
+    },
+    "arxiv:2612.39083": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Explainable AI for Scientific Discovery"
+    },
+    "arxiv:2612.39085": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents"
+    },
+    "arxiv:2612.39129": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Visual Coding: From Human Intent to Executable Visual Artifacts"
+    },
+    "arxiv:2612.39160": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization"
+    },
+    "arxiv:2612.39165": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "The wearable as part of the N-of-1 trial: measurement error, feedback and the role of agentic artificial intelligence"
+    },
+    "arxiv:2612.39179": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents"
+    },
+    "arxiv:2612.39200": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces"
+    },
+    "arxiv:2612.39205": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?"
+    },
+    "arxiv:2612.39236": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "CAMSPER: a governed agentic AI platform for data-intensive science"
+    },
+    "arxiv:2612.39241": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies"
+    },
+    "arxiv:2612.39325": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems"
+    },
+    "arxiv:2612.39379": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning"
+    },
+    "arxiv:2612.39405": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing"
+    },
+    "arxiv:2612.39410": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation"
+    },
+    "arxiv:2612.39494": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Learning Dynamics Reveal Adversarial Distance and Membership Risk"
+    },
+    "arxiv:2612.39507": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains"
+    },
+    "arxiv:2612.39510": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor"
+    },
+    "arxiv:2612.39527": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation"
+    },
+    "arxiv:2612.39531": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning"
+    },
+    "arxiv:2612.39541": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents"
+    },
+    "arxiv:2612.39625": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence"
+    },
+    "arxiv:2612.39655": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition"
+    },
+    "arxiv:2612.39656": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers"
+    },
+    "arxiv:2612.39676": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication"
+    },
+    "arxiv:2612.39703": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback"
+    },
+    "arxiv:2612.39727": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "A harness for evaluating coding agents that build surrogate models"
+    },
+    "arxiv:2612.39749": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis"
+    },
+    "arxiv:2612.39766": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"
+    },
+    "arxiv:2612.39801": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems"
+    },
+    "arxiv:2612.39815": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Safe Automated Research"
+    },
+    "arxiv:2612.39844": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
+    },
+    "arxiv:2612.39907": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning"
+    },
+    "arxiv:2612.39943": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Inference-Time Attention Manipulation"
+    },
+    "arxiv:2612.39946": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "What Makes an LLM Swarm Police Itself?"
+    },
+    "arxiv:2612.40020": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory"
+    },
+    "arxiv:2612.40053": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms"
+    },
+    "arxiv:2612.40054": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance"
+    },
+    "arxiv:2612.40097": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs"
+    },
+    "arxiv:2612.40127": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains"
+    },
+    "arxiv:2612.40148": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Adaptive Macro Learning"
+    },
+    "arxiv:2612.40150": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps"
+    },
+    "arxiv:2612.40160": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS"
+    },
+    "arxiv:2612.40183": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference"
+    },
+    "arxiv:2612.40200": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Enhancing LLM Factuality for Structured Data"
+    },
+    "arxiv:2612.40208": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift"
+    },
+    "arxiv:2612.40230": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution"
+    },
+    "arxiv:2612.40263": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography"
+    },
+    "arxiv:2612.40269": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments"
+    },
+    "arxiv:2612.40271": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Certified Robustness for Deep Reinforcement Learning: A Survey"
+    },
+    "arxiv:2612.40277": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Improving Attacks on Agents with Adversarial Decision Support"
+    },
+    "arxiv:2612.40308": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems"
+    },
+    "arxiv:2612.40318": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Data-Centric Reward Model Debiasing via Annotation Auditing"
+    },
+    "arxiv:2612.40337": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles"
+    },
+    "arxiv:2612.40338": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes"
+    },
+    "arxiv:2612.40340": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design"
+    },
+    "arxiv:2612.40347": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness"
+    },
+    "arxiv:2612.40355": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Design and Evaluation of an On-Premises Verifiable AI Feedback System for Handwritten College English Writing"
+    },
+    "arxiv:2612.40359": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "COVER-DDI: A Coverage-Stratified Evaluation of LLM-Based Drug-Drug Interaction Verification"
+    },
+    "arxiv:2612.40377": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models"
+    },
+    "arxiv:2612.40380": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems"
+    },
+    "arxiv:2612.40388": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma"
+    },
+    "arxiv:2612.40391": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence"
+    },
+    "arxiv:2612.40396": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection"
+    },
+    "arxiv:2612.40402": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report"
+    },
+    "arxiv:2612.40435": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation"
+    },
+    "arxiv:2612.40453": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Titrate: Evaluating LLM agents with fewer executions"
+    },
+    "arxiv:2612.40461": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts"
+    },
+    "arxiv:2612.40465": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory"
+    },
+    "arxiv:2612.40479": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Beyond Predictive Confidence: First-Hit Attention Paths for Answer Error Detection"
+    },
+    "arxiv:2612.40532": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?"
+    },
+    "arxiv:2612.40550": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "A Self-versus-Peer Test of Pre-generation Probes in the AIMO Interpretability Challenge"
+    },
+    "arxiv:2612.40569": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Evidence-Driven AI Decision-Making Under Uncertainty"
+    },
+    "arxiv:2612.40619": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents"
+    },
+    "arxiv:2612.40621": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization"
+    },
+    "arxiv:2612.40646": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing"
+    },
+    "arxiv:2612.40648": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth"
+    },
+    "arxiv:2612.40654": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS"
+    },
+    "arxiv:2612.40696": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking"
+    },
+    "arxiv:2612.40697": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation"
+    },
+    "arxiv:2612.40707": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests"
+    },
+    "arxiv:2612.40708": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked"
+    },
+    "arxiv:2612.40714": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem"
+    },
+    "arxiv:2612.40743": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Authorization-Preserving Context for AI Agents"
+    },
+    "arxiv:2612.40753": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents"
+    },
+    "arxiv:2612.40763": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution"
+    },
+    "arxiv:2612.40783": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback"
+    },
+    "arxiv:2612.40814": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Non-crossing prediction intervals with kernel sum-of-squares"
+    },
+    "arxiv:2612.40834": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling"
+    },
+    "arxiv:2612.40841": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging"
+    },
+    "arxiv:2612.40886": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Predicting Chain-of-Thought Correctness from Trajectory Geometry"
+    },
+    "arxiv:2612.40894": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations"
+    },
+    "arxiv:2612.40897": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips"
+    },
+    "arxiv:2612.40941": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "CCV: Compositional Consensus Verification for Multimodal Geometry Reasoning"
+    },
+    "arxiv:2612.40944": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Proxy-Robust Training-free Detection of LLM-Generated Text via Calibrated Neuron-Level Evidence"
+    },
+    "arxiv:2612.40978": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "CPE: Certified Partial Execution for Consensus-Based Program Selection"
+    },
+    "arxiv:2612.40984": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL"
+    },
+    "arxiv:2612.41004": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees"
+    },
+    "arxiv:2612.41017": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate"
+    },
+    "arxiv:2612.41065": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding"
+    },
+    "arxiv:2612.41079": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design"
+    },
+    "arxiv:2612.41080": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Clarification Timing under a Fixed Search Budget"
+    },
+    "arxiv:2612.41084": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models"
+    },
+    "arxiv:2612.41200": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes"
+    },
+    "arxiv:2612.41209": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation"
+    },
+    "arxiv:2612.41217": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
+    },
+    "arxiv:2612.41227": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems"
+    },
+    "arxiv:2612.41253": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift"
+    },
+    "arxiv:2612.41273": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections"
+    },
+    "arxiv:2612.41276": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It"
+    },
+    "arxiv:2612.41292": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents"
+    },
+    "arxiv:2612.41298": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning"
+    },
+    "arxiv:2612.41316": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers"
+    },
+    "arxiv:2612.41317": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State"
+    },
+    "arxiv:2612.41368": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
+    },
+    "arxiv:2612.41397": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
+    },
+    "arxiv:2612.41408": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers"
+    },
+    "arxiv:2612.41435": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure"
+    },
+    "arxiv:2612.41450": {
+      "first_seen_report_date": "2026-12-28",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
     }
   }
 }
